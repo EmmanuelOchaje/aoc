@@ -83,8 +83,8 @@ export default function HomePage() {
           <div className="grid grid-cols-2 gap-2 sm:gap-3.5">
             <div className="relative col-span-2 h-[180px] overflow-hidden rounded-[var(--radius-tile)] sm:h-[220px] md:h-[270px]">
               <Image
-                src="/images/handling-carton.jpg"
-                alt="Shipment carton weighed and packed for dispatch"
+                src="/images/handling-dried-fish.jpg"
+                alt="Dried fish laid out at the Oshodi office before packing"
                 fill
                 sizes="(min-width: 768px) 50vw, 100vw"
                 className="object-cover"
@@ -92,8 +92,8 @@ export default function HomePage() {
             </div>
             <div className="relative h-[150px] overflow-hidden rounded-[var(--radius-tile)] sm:h-[180px] md:h-[220px]">
               <Image
-                src="/images/handling-packing-1.jpg"
-                alt="Item wrapped for shipping"
+                src="/images/handling-bubblewrap.jpg"
+                alt="Cosmetics packed in bubble wrap inside a carton"
                 fill
                 sizes="(min-width: 768px) 25vw, 50vw"
                 className="object-cover"
@@ -101,8 +101,8 @@ export default function HomePage() {
             </div>
             <div className="relative h-[150px] overflow-hidden rounded-[var(--radius-tile)] sm:h-[180px] md:h-[220px]">
               <Image
-                src="/images/handling-packing-2.jpg"
-                alt="Items being packed into a shipping box"
+                src="/images/handling-fabric.jpg"
+                alt="Ankara fabric and clothing packed in a carton"
                 fill
                 sizes="(min-width: 768px) 25vw, 50vw"
                 className="object-cover"
@@ -162,8 +162,8 @@ export default function HomePage() {
       <section id="why" className="px-4 sm:px-6">
         <div className="relative grid min-h-[460px] gap-6 overflow-hidden rounded-[var(--radius-card)] bg-night p-6 sm:min-h-[560px] sm:gap-10 sm:p-11 md:grid-cols-2">
           <Image
-            src="/images/warehouse-why.jpg"
-            alt="Warehouse weighing shot"
+            src="/images/why-sealed-carton.jpg"
+            alt="Vacuum-sealed dried fish packed into a carton for dispatch"
             fill
             sizes="100vw"
             className="object-cover"
